@@ -1,0 +1,4 @@
+target/
+.mvn/
+tmp.txt
+.idea/
