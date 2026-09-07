@@ -15,17 +15,18 @@ export const AuthProvider = ({ children }: Props) => {
         return stored ? JSON.parse(stored) : null;
     });
 
-    const [accessToken, setAccessToken] = useState<string | null>(null);  // TODO: nên dùg zustand
+    // const [accessToken, setAccessToken] = useState<string | null>(null);  // TODO: nên dùg zustand
 
     // Các hàm cập nhật cụ thể để tối thiểu hóa quyền
     const contextLogin = (user: ContextUser, token: string) => {
         setCurrentUser(user);
-        setAccessToken(token);
+        // setAccessToken(token);
+        console.log(token)
         localStorage.setItem("user", JSON.stringify(user)); // lưu lâu dài để dùng lại khi refresh
     };
     const contextLogout = () => {
         setCurrentUser(null);
-        setAccessToken(null);
+        // setAccessToken(null);
         localStorage.removeItem("user");
     };
 

@@ -15,7 +15,8 @@ const mapRole = {
     "MANAGER": "Quản lý",
     "RECEPTIONIST": "Lễ tân",
     "RESIDENT": "Cư dân",
-    "TECHNICIAN": "Nhân viên bảo trì"
+    "TECHNICIAN": "Nhân viên bảo trì",
+    "ACCOUNTANT": "Kế toán"
 }
 
 export default function AccountInfoForm({ isOpen, onClose }: Args) {

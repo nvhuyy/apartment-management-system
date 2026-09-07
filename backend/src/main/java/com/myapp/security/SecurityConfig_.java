@@ -16,17 +16,17 @@ import org.springframework.security.web.authentication.UsernamePasswordAuthentic
 @Configuration
 @EnableWebSecurity
 @RequiredArgsConstructor
-public class SecurityConfig {
+public class SecurityConfig_ {
 
     private final JwtAuthenticationFilter jwtFilter;
 
     @Bean
-    public PasswordEncoder passwordEncoder() {
+    public PasswordEncoder passwordEncoder_() {
         return new BCryptPasswordEncoder();
     }
 
     @Bean
-    public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {    // điều chỉnh cơ chế Security Everything mặc định
+    public SecurityFilterChain securityFilterChain_(HttpSecurity http) throws Exception {    // điều chỉnh cơ chế Security Everything mặc định
         http
                 // 1. Tắt CSRF (vì bạn dùng API/JWT, không dùng Session/Cookie truyền thống)
                 .csrf(AbstractHttpConfigurer::disable)

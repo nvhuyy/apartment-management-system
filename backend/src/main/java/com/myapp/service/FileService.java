@@ -25,7 +25,7 @@ public class FileService {
         try {
             Files.createDirectories(this.uploadDir);
         } catch (IOException e) {
-            throw new RuntimeException("Không thể tạo thư mục upload", e);
+            throw new RuntimeException("Không thể tạo thư mục uploads", e);
         }
     }
 
